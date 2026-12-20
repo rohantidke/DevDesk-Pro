@@ -137,4 +137,22 @@ Full logs: [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md) · [docs/code0-evidence/co
 ## Screenshots & Live Demo
 - **Live Frontend:** *(add Vercel URL after deployment)*
 - **Live API Health:** *(add Render URL `/api/v1/health` after deployment)*
-- **App Screenshots:** *(add 5–6 screenshots under `docs/screenshots/` after local verification)*
+
+### Application Screenshots
+#### Login Experience
+![DevDesk Pro Login](docs/screenshots/01-login.png)
+
+#### Admin Dashboard
+![DevDesk Pro Admin Dashboard](docs/screenshots/02-admin-dashboard.png.png)
+
+#### Incident Management & Filters
+![DevDesk Pro Incidents and Filters](docs/screenshots/03-incidentandfilter.png)
+
+#### Incident Details, SLA & Collaboration
+![DevDesk Pro Incident Details](docs/screenshots/incidentdetail.png)
+
+#### Reports & Analytics
+![DevDesk Pro Reports and Analytics](docs/screenshots/anlyticsandreport.png)
+
+#### Profile & Settings
+![DevDesk Pro Profile and Settings](docs/screenshots/profilesetting.png)
